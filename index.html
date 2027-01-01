@@ -1,0 +1,1793 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sourav Das &amp; Sumpa Chakraborty | সৌরভ দাস ও সুম্পা চক্রবর্তী — Wedding Invitation</title>
+  <meta name="description" content="Wedding Invitation of Sourav Das & Sumpa Chakraborty — Wedding: 14 March 2027 at 150/2, Beleghata Main Rd, Kulia, Beleghata, Kolkata - 700010." />
+
+  <!-- Google Fonts: Script, Serif, Sans-Serif, and Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Hind+Siliguri:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =====================================================================
+       LUMINOUS IVORY, CHAMPAGNE GOLD & ROSE BLUSH THEME
+       ===================================================================== */
+    :root {
+      --bg-alabaster: #FFFDF9;
+      --bg-ivory: #FDF8F3;
+      --bg-blush: #FBF2EB;
+      --bg-pearl: #F9F4EE;
+      --bg-footer: #F5EAE1;
+
+      --card-white: #FFFFFF;
+      --border-gold: rgba(201, 160, 99, 0.30);
+      --border-gold-strong: rgba(200, 159, 96, 0.55);
+      --shadow-airy: 0 12px 32px rgba(155, 118, 92, 0.08);
+      --shadow-hover: 0 16px 40px rgba(155, 118, 92, 0.14);
+
+      --rose: #C08278;
+      --rose-dark: #A96B61;
+      --rose-pale: #F6E5E1;
+      --gold: #C89F60;
+      --gold-shimmer: #E2C799;
+      --gold-ornament: #D8BA85;
+      --sage: #8CA190;
+      --sage-pale: #ECF1ED;
+
+      --text-heading: #4A3A35;
+      --text-body: #6A5750;
+      --text-muted: #8F7B73;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", "Hind Siliguri", sans-serif;
+      background-color: var(--bg-alabaster);
+      color: var(--text-body);
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    /* Language Toggle Visibility Rules */
+    body[data-lang="en"] .bn-only,
+    body[data-lang="en"] .bi-sep {
+      display: none !important;
+    }
+
+    body[data-lang="bn"] .en-only,
+    body[data-lang="bn"] .bi-sep {
+      display: none !important;
+    }
+
+    .bn-block { display: block; }
+    .font-bn-serif { font-family: "Noto Serif Bengali", serif; }
+    .font-bn { font-family: "Hind Siliguri", sans-serif; }
+
+    /* Subtle Falling Petal & Gold Sparkle Canvas */
+    #petalsCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    /* =====================================================================
+       1. OPENING IVORY / CHAMPAGNE ENVELOPE OVERLAY
+       ===================================================================== */
+    #welcomeOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      background: linear-gradient(155deg, #FFFDF9 0%, #FBF2EB 50%, #F5EAE1 100%);
+      transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
+    }
+
+    #welcomeOverlay.opened {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-card {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      padding: 3.1rem 1.85rem;
+      text-align: center;
+      border-radius: 24px;
+      background: #FAF3EC;
+      border: 1px solid rgba(200, 159, 96, 0.45);
+      box-shadow:
+        0 20px 60px rgba(155, 118, 92, 0.14),
+        inset 0 0 0 8px rgba(255, 255, 255, 0.68),
+        inset 0 0 0 9px rgba(200, 159, 96, 0.22);
+    }
+
+    .corner-ornament {
+      position: absolute;
+      width: 52px;
+      height: 52px;
+      color: var(--gold-ornament);
+      opacity: 0.72;
+      pointer-events: none;
+    }
+    .corner-ornament.tl { top: 12px; left: 12px; }
+    .corner-ornament.tr { top: 12px; right: 12px; transform: scaleX(-1); }
+    .corner-ornament.bl { bottom: 12px; left: 12px; transform: scaleY(-1); }
+    .corner-ornament.br { bottom: 12px; right: 12px; transform: scale(-1, -1); }
+
+    .envelope-blessing {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: 1.08rem;
+      color: var(--rose-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .envelope-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .envelope-names-en {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(2.8rem, 9.5vw, 4.1rem);
+      font-weight: 400;
+      color: var(--text-heading);
+      line-height: 1.12;
+    }
+
+    .envelope-names-en span {
+      color: var(--gold);
+      font-size: 0.8em;
+    }
+
+    .envelope-names-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: clamp(1.3rem, 4.6vw, 1.75rem);
+      font-weight: 600;
+      color: var(--rose);
+      margin-top: 0.3rem;
+    }
+
+    .envelope-date-line {
+      display: inline-block;
+      margin: 1.1rem auto 1.9rem;
+      padding: 0.42rem 1.25rem;
+      border-top: 1px solid var(--gold-shimmer);
+      border-bottom: 1px solid var(--gold-shimmer);
+      font-family: "Cormorant Garamond", "Noto Serif Bengali", serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    .wax-seal-btn {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 158px;
+      height: 158px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.88);
+      background: radial-gradient(circle at 32% 28%, #F4E4C6 0%, #DFC08B 48%, #C89F60 100%);
+      color: var(--text-heading);
+      cursor: pointer;
+      box-shadow:
+        0 12px 28px rgba(176, 134, 72, 0.32),
+        inset 0 2px 6px rgba(255, 255, 255, 0.78),
+        inset 0 -3px 8px rgba(145, 102, 42, 0.25);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+      padding: 0.9rem;
+      text-align: center;
+    }
+
+    .wax-seal-btn::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 1px dashed rgba(255, 255, 255, 0.72);
+      pointer-events: none;
+    }
+
+    .wax-seal-btn:hover {
+      transform: scale(1.05) translateY(-2px);
+      box-shadow:
+        0 16px 34px rgba(176, 134, 72, 0.42),
+        inset 0 2px 8px rgba(255, 255, 255, 0.85);
+    }
+
+    .wax-seal-btn .seal-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .wax-seal-btn .seal-bn {
+      font-family: "Hind Siliguri", sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-top: 0.28rem;
+      line-height: 1.2;
+      color: #4A3A35;
+    }
+
+    .envelope-silent-link {
+      display: block;
+      margin: 1.2rem auto 0;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* =====================================================================
+       2. STICKY TOP BAR (Language Toggle) & FLOATING MUSIC CONTROLLER
+       ===================================================================== */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 220;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 1rem;
+      background: rgba(255, 253, 249, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .top-brand {
+      font-family: "Great Vibes", cursive;
+      font-size: 1.55rem;
+      color: var(--text-heading);
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .top-brand span {
+      color: var(--gold);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.16rem;
+      padding: 0.25rem;
+      border-radius: 50px;
+      background: #FFFDF9;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 4px 14px rgba(155, 118, 92, 0.06);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-body);
+      font-family: "Poppins", "Hind Siliguri", sans-serif;
+      font-size: 0.76rem;
+      font-weight: 500;
+      padding: 0.34rem 0.75rem;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--rose-pale);
+      color: var(--text-heading);
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px rgba(192, 130, 120, 0.35);
+    }
+
+    .floating-music {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 260;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.05rem;
+      border-radius: 50px;
+      background: rgba(255, 253, 249, 0.92);
+      border: 1px solid var(--border-gold-strong);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-hover);
+      color: var(--text-heading);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .floating-music:hover {
+      transform: translateY(-2px);
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 14px;
+    }
+
+    .eq-bars span {
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background: var(--rose);
+    }
+
+    .floating-music.playing .eq-bars span:nth-child(1) { animation: eq 0.85s infinite ease-in-out; }
+    .floating-music.playing .eq-bars span:nth-child(2) { animation: eq 0.85s 0.2s infinite ease-in-out; }
+    .floating-music.playing .eq-bars span:nth-child(3) { animation: eq 0.85s 0.35s infinite ease-in-out; }
+
+    @keyframes eq {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    /* =====================================================================
+       3. HERO SECTION & LIVE COUNTDOWN
+       ===================================================================== */
+    header.hero {
+      position: relative;
+      z-index: 2;
+      min-height: calc(100vh - 58px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.25rem 4.2rem;
+      background: linear-gradient(175deg, #FFFDF9 0%, #FDF3EC 52%, #FAF0E8 100%);
+      border-bottom: 1px solid var(--border-gold);
+      overflow: hidden;
+    }
+
+    .hero-corner {
+      position: absolute;
+      width: clamp(90px, 18vw, 185px);
+      height: clamp(90px, 18vw, 185px);
+      color: var(--gold-ornament);
+      opacity: 0.36;
+      pointer-events: none;
+    }
+    .hero-corner.tl { top: 0; left: 0; }
+    .hero-corner.tr { top: 0; right: 0; transform: scaleX(-1); }
+    .hero-corner.bl { bottom: 0; left: 0; transform: scaleY(-1); }
+    .hero-corner.br { bottom: 0; right: 0; transform: scale(-1, -1); }
+
+    .mandala-halo {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(560px, 92vw);
+      height: min(560px, 92vw);
+      transform: translate(-50%, -50%);
+      color: #EBCFC9;
+      opacity: 0.42;
+      pointer-events: none;
+      animation: slowSpin 65s linear infinite;
+    }
+
+    @keyframes slowSpin {
+      from { transform: translate(-50%, -50%) rotate(0deg); }
+      to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+      width: 100%;
+    }
+
+    .hero-topper-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: var(--rose-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .hero-topper-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(0.95rem, 2.2vw, 1.12rem);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-names-en {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(3.3rem, 9.5vw, 5.4rem);
+      font-weight: 400;
+      color: var(--text-heading);
+      line-height: 1.12;
+    }
+
+    .hero-names-en span {
+      color: var(--gold);
+      font-size: 0.78em;
+      margin: 0 0.12rem;
+    }
+
+    .hero-names-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: clamp(1.45rem, 4.4vw, 2.15rem);
+      font-weight: 600;
+      color: var(--rose);
+      margin-top: 0.25rem;
+    }
+
+    .date-ribbon {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.2rem;
+      margin: 1.5rem auto 0;
+      padding: 0.7rem 1.7rem;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-airy);
+      font-family: "Cormorant Garamond", "Noto Serif Bengali", serif;
+      font-size: clamp(1rem, 2.6vw, 1.18rem);
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    .countdown-wrap {
+      margin-top: 2.2rem;
+    }
+
+    .countdown-title {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .countdown-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .cd-card {
+      min-width: 78px;
+      padding: 0.85rem 0.95rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-airy);
+    }
+
+    .cd-num {
+      display: block;
+      font-family: "Cormorant Garamond", "Noto Serif Bengali", serif;
+      font-size: 2.05rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-heading);
+    }
+
+    .cd-lbl {
+      display: block;
+      margin-top: 0.28rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--rose-dark);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 2.2rem;
+    }
+
+    .btn-rose, .btn-champagne {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .btn-rose {
+      background: var(--rose);
+      color: #FFFFFF;
+      border: 1px solid var(--rose);
+      box-shadow: 0 8px 22px rgba(192, 130, 120, 0.28);
+    }
+
+    .btn-rose:hover {
+      background: var(--rose-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-champagne {
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--text-heading);
+      border: 1px solid var(--border-gold-strong);
+      box-shadow: var(--shadow-airy);
+    }
+
+    .btn-champagne:hover {
+      background: var(--bg-blush);
+      transform: translateY(-2px);
+    }
+
+    /* =====================================================================
+       SHARED SECTION LAYOUT
+       ===================================================================== */
+    .section {
+      position: relative;
+      z-index: 2;
+      padding: 4.5rem 1.25rem;
+      text-align: center;
+    }
+
+    .section-alabaster { background: var(--bg-alabaster); }
+    .section-blush { background: var(--bg-blush); }
+    .section-pearl { background: var(--bg-pearl); }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .section-heading-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.1rem, 4.8vw, 2.8rem);
+      font-weight: 600;
+      color: var(--text-heading);
+      line-height: 1.15;
+    }
+
+    .section-heading-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: clamp(1.3rem, 3.6vw, 1.75rem);
+      font-weight: 600;
+      color: var(--rose);
+      margin-top: 0.2rem;
+    }
+
+    .lotus-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+      margin: 0.9rem auto 2.2rem;
+      color: var(--sage);
+    }
+
+    .lotus-divider::before,
+    .lotus-divider::after {
+      content: "";
+      width: 68px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-shimmer), transparent);
+    }
+
+    /* =====================================================================
+       4. FAMILY BLESSINGS SECTION
+       ===================================================================== */
+    .note-frame {
+      max-width: 780px;
+      margin: 0 auto 2.2rem;
+      padding: 2.5rem 1.85rem;
+      border-radius: 20px;
+      background: var(--card-white);
+      border: 1px solid var(--border-gold);
+      box-shadow:
+        var(--shadow-airy),
+        inset 0 0 0 7px #FFFDF9,
+        inset 0 0 0 8px rgba(201, 160, 99, 0.2);
+    }
+
+    .note-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.22rem, 2.8vw, 1.44rem);
+      color: var(--text-heading);
+      line-height: 1.65;
+    }
+
+    .note-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: clamp(1rem, 2.4vw, 1.16rem);
+      color: var(--text-body);
+      margin-top: 1rem;
+      line-height: 1.85;
+    }
+
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .family-card {
+      background: var(--card-white);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 2rem 1.5rem;
+      box-shadow: var(--shadow-airy);
+    }
+
+    .family-badge {
+      display: inline-block;
+      padding: 0.25rem 0.92rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    .badge-rose {
+      background: var(--rose-pale);
+      color: var(--rose-dark);
+    }
+
+    .badge-sage {
+      background: var(--sage-pale);
+      color: #4E6352;
+    }
+
+    .family-person-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    .family-person-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--rose);
+      margin-bottom: 0.85rem;
+    }
+
+    .family-members {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      line-height: 1.85;
+      border-top: 1px dashed rgba(201, 160, 99, 0.35);
+      padding-top: 0.85rem;
+    }
+
+    .family-members strong {
+      color: var(--text-heading);
+      font-weight: 500;
+    }
+
+    /* =====================================================================
+       5. EVENTS SECTION (WEDDING & RECEPTION)
+       ===================================================================== */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .event-card {
+      background: var(--card-white);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 2.5rem 1.85rem;
+      box-shadow: var(--shadow-airy);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .event-title-en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--text-heading);
+      line-height: 1.15;
+    }
+
+    .event-title-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--rose);
+      margin-bottom: 1.2rem;
+    }
+
+    .event-detail {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      margin: 0.6rem 0;
+    }
+
+    .event-detail strong {
+      color: var(--text-heading);
+      font-weight: 600;
+    }
+
+    .landmark-pill {
+      display: inline-block;
+      margin-top: 0.45rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 12px;
+      background: var(--bg-blush);
+      border: 1px solid var(--border-gold);
+      font-size: 0.84rem;
+      color: var(--text-heading);
+    }
+
+    .event-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin-top: 1.75rem;
+    }
+
+    .btn-pill-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      padding: 0.6rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-pill-rose {
+      background: var(--rose-pale);
+      color: var(--rose-dark);
+      border: 1px solid rgba(192, 130, 120, 0.38);
+    }
+
+    .btn-pill-rose:hover {
+      background: var(--rose);
+      color: #FFFFFF;
+    }
+
+    .btn-pill-gold {
+      background: #FFFDF9;
+      color: var(--text-heading);
+      border: 1px solid var(--border-gold-strong);
+    }
+
+    .btn-pill-gold:hover {
+      background: var(--bg-blush);
+    }
+
+    /* =====================================================================
+       6. 9-PHOTO POLAROID GALLERY & LIGHT FROSTED LIGHTBOX
+       ===================================================================== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 820px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+      }
+    }
+
+    .polaroid-card {
+      background: var(--card-white);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 0.62rem 0.62rem 0.9rem;
+      box-shadow: var(--shadow-airy);
+      cursor: pointer;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .polaroid-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .polaroid-img-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg-pearl);
+    }
+
+    .polaroid-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .polaroid-card:hover .polaroid-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .polaroid-caption {
+      margin-top: 0.65rem;
+      font-size: 0.84rem;
+      color: var(--text-heading);
+      line-height: 1.35;
+    }
+
+    .polaroid-caption .cap-bn {
+      font-family: "Hind Siliguri", sans-serif;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      display: block;
+    }
+
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      background: rgba(253, 248, 243, 0.95);
+      backdrop-filter: blur(14px);
+    }
+
+    #lightbox.open {
+      display: flex;
+    }
+
+    .lb-inner {
+      position: relative;
+      max-width: 760px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .lb-frame {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 100%;
+      max-height: 70vh;
+      padding: 0.65rem;
+      background: #FFFFFF;
+      border: 1px solid var(--border-gold-strong);
+      border-radius: 16px;
+      box-shadow: 0 20px 55px rgba(155, 118, 92, 0.16);
+    }
+
+    .lb-frame img {
+      max-width: 100%;
+      max-height: 66vh;
+      border-radius: 10px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lb-caption {
+      margin-top: 1rem;
+      font-family: "Cormorant Garamond", "Noto Serif Bengali", serif;
+      font-size: 1.25rem;
+      color: var(--text-heading);
+    }
+
+    .lb-counter {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .lb-close, .lb-nav {
+      position: fixed;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-gold-strong);
+      background: #FFFFFF;
+      color: var(--text-heading);
+      font-size: 1.35rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-airy);
+    }
+
+    .lb-close { top: 18px; right: 18px; }
+    .lb-prev { top: 50%; left: 16px; transform: translateY(-50%); }
+    .lb-next { top: 50%; right: 16px; transform: translateY(-50%); }
+
+    /* =====================================================================
+       7. CONTACT US SECTION (Direct Call & WhatsApp — No RSVP Form)
+       ===================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .contact-card {
+      background: var(--card-white);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-airy);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .contact-phone {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      margin-bottom: 1.15rem;
+      letter-spacing: 0.03em;
+    }
+
+    .contact-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn-wa {
+      background: var(--sage-pale);
+      color: #3E5242;
+      border: 1px solid rgba(140, 161, 144, 0.45);
+    }
+
+    .btn-wa:hover {
+      background: var(--sage);
+      color: #FFFFFF;
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      z-index: 400;
+      max-width: min(360px, calc(100% - 32px));
+      padding: 0.68rem 1.2rem;
+      border-radius: 50px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-gold-strong);
+      color: var(--text-heading);
+      font-size: 0.8rem;
+      box-shadow: var(--shadow-hover);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      text-align: center;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =====================================================================
+       8. FOOTER
+       ===================================================================== */
+    footer {
+      position: relative;
+      z-index: 2;
+      background: var(--bg-footer);
+      color: var(--text-body);
+      text-align: center;
+      padding: 3.2rem 1.25rem 4.8rem;
+      border-top: 1px solid var(--border-gold);
+    }
+
+    .footer-names-en {
+      font-family: "Great Vibes", cursive;
+      font-size: 2.65rem;
+      color: var(--text-heading);
+      line-height: 1.15;
+    }
+
+    .footer-names-bn {
+      font-family: "Noto Serif Bengali", serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--rose);
+      margin-bottom: 0.45rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+
+<body data-lang="both" class="no-scroll">
+
+  <!-- Soft Falling Blush Petal & Gold Sparkle Canvas -->
+  <canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+  <!-- Background Audio Element -->
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="audio1.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- =====================================================================
+       1. OPENING IVORY / CHAMPAGNE ENVELOPE OVERLAY
+       ===================================================================== -->
+  <div id="welcomeOverlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation">
+    <div class="envelope-card">
+      <svg class="corner-ornament tl" viewBox="0 0 60 60" fill="none"><path d="M4 56V20C4 11.16 11.16 4 20 4H56" stroke="currentColor" stroke-width="1.6"/><path d="M12 48V24C12 17.37 17.37 12 24 12H48" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><circle cx="17" cy="17" r="3" fill="currentColor" opacity="0.65"/></svg>
+      <svg class="corner-ornament tr" viewBox="0 0 60 60" fill="none"><path d="M4 56V20C4 11.16 11.16 4 20 4H56" stroke="currentColor" stroke-width="1.6"/><path d="M12 48V24C12 17.37 17.37 12 24 12H48" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><circle cx="17" cy="17" r="3" fill="currentColor" opacity="0.65"/></svg>
+      <svg class="corner-ornament bl" viewBox="0 0 60 60" fill="none"><path d="M4 56V20C4 11.16 11.16 4 20 4H56" stroke="currentColor" stroke-width="1.6"/><path d="M12 48V24C12 17.37 17.37 12 24 12H48" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><circle cx="17" cy="17" r="3" fill="currentColor" opacity="0.65"/></svg>
+      <svg class="corner-ornament br" viewBox="0 0 60 60" fill="none"><path d="M4 56V20C4 11.16 11.16 4 20 4H56" stroke="currentColor" stroke-width="1.6"/><path d="M12 48V24C12 17.37 17.37 12 24 12H48" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><circle cx="17" cy="17" r="3" fill="currentColor" opacity="0.65"/></svg>
+
+      <div class="envelope-blessing">শ্রী শ্রী প্রজাপতয়ে নমঃ • শুভ বিবাহ</div>
+      <div class="envelope-sub">Wedding Invitation</div>
+
+      <h1 class="envelope-names-en">Sourav Das <span>&amp;</span><br/>Sumpa Chakraborty</h1>
+      <div class="envelope-names-bn">সৌরভ দাস ও সুম্পা চক্রবর্তী</div>
+
+      <div class="envelope-date-line">
+        14 March 2027
+      </div>
+
+      <div>
+        <button class="wax-seal-btn" id="openWithMusicBtn" type="button">
+          <span class="seal-en">Tap to Open<br/>Invitation</span>
+          <span class="seal-bn">আমন্ত্রণপত্র খুলতে<br/>ট্যাপ করুন</span>
+        </button>
+      </div>
+
+      <button class="envelope-silent-link" id="openSilentBtn" type="button">
+        Open without music / গান ছাড়া খুলুন
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. STICKY TOP BAR WITH LANGUAGE TOGGLE
+       ===================================================================== -->
+  <nav class="top-bar" aria-label="Primary navigation">
+    <a href="#top" class="top-brand">Sourav <span>&amp;</span> Sumpa</a>
+    <div class="lang-toggle" role="group" aria-label="Language switcher">
+      <button class="lang-btn active" data-set-lang="both" type="button">Both</button>
+      <button class="lang-btn" data-set-lang="bn" type="button">বাংলা</button>
+      <button class="lang-btn" data-set-lang="en" type="button">English</button>
+    </div>
+  </nav>
+
+  <!-- Floating Music Controller -->
+  <button class="floating-music" id="musicBtn" type="button" aria-label="Toggle music">
+    <span class="eq-bars"><span></span><span></span><span></span></span>
+    <span id="musicBtnLabel">Music</span>
+  </button>
+
+  <!-- =====================================================================
+       3. HERO SECTION & LIVE COUNTDOWN
+       ===================================================================== -->
+  <header class="hero" id="top">
+    <svg class="hero-corner tl" viewBox="0 0 180 180" fill="none"><path d="M0 140C45 135 65 110 75 75C85 40 110 15 140 0" stroke="currentColor" stroke-width="1.2"/><path d="M0 95C30 92 48 75 56 50C64 25 80 10 95 0" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 4"/><circle cx="38" cy="38" r="14" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="38" r="4" fill="currentColor"/></svg>
+    <svg class="hero-corner tr" viewBox="0 0 180 180" fill="none"><path d="M0 140C45 135 65 110 75 75C85 40 110 15 140 0" stroke="currentColor" stroke-width="1.2"/><path d="M0 95C30 92 48 75 56 50C64 25 80 10 95 0" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 4"/><circle cx="38" cy="38" r="14" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="38" r="4" fill="currentColor"/></svg>
+    <svg class="hero-corner bl" viewBox="0 0 180 180" fill="none"><path d="M0 140C45 135 65 110 75 75C85 40 110 15 140 0" stroke="currentColor" stroke-width="1.2"/><path d="M0 95C30 92 48 75 56 50C64 25 80 10 95 0" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 4"/><circle cx="38" cy="38" r="14" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="38" r="4" fill="currentColor"/></svg>
+    <svg class="hero-corner br" viewBox="0 0 180 180" fill="none"><path d="M0 140C45 135 65 110 75 75C85 40 110 15 140 0" stroke="currentColor" stroke-width="1.2"/><path d="M0 95C30 92 48 75 56 50C64 25 80 10 95 0" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 4"/><circle cx="38" cy="38" r="14" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="38" r="4" fill="currentColor"/></svg>
+
+    <svg class="mandala-halo" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+      <circle cx="200" cy="200" r="180" stroke="currentColor" stroke-width="1"/>
+      <circle cx="200" cy="200" r="158" stroke="currentColor" stroke-width="0.8" stroke-dasharray="5 6"/>
+      <circle cx="200" cy="200" r="126" stroke="currentColor" stroke-width="0.9"/>
+      <g stroke="currentColor" stroke-width="0.9">
+        <ellipse cx="200" cy="60" rx="18" ry="42"/>
+        <ellipse cx="200" cy="340" rx="18" ry="42"/>
+        <ellipse cx="60" cy="200" rx="42" ry="18"/>
+        <ellipse cx="340" cy="200" rx="42" ry="18"/>
+        <ellipse cx="101" cy="101" rx="18" ry="42" transform="rotate(-45 101 101)"/>
+        <ellipse cx="299" cy="299" rx="18" ry="42" transform="rotate(-45 299 299)"/>
+        <ellipse cx="299" cy="101" rx="18" ry="42" transform="rotate(45 299 101)"/>
+        <ellipse cx="101" cy="299" rx="18" ry="42" transform="rotate(45 101 299)"/>
+      </g>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-topper-bn bn-only">শ্রী শ্রী প্রজাপতয়ে নমঃ</div>
+      <div class="hero-topper-en en-only">Together with their families</div>
+
+      <h1 class="hero-names-en en-only">Sourav Das <span>&amp;</span><br/>Sumpa Chakraborty</h1>
+      <div class="hero-names-bn bn-only">সৌরভ দাস ও সুম্পা চক্রবর্তী</div>
+
+      <div class="date-ribbon">
+        <span class="en-only">Wedding: Sunday, 14 March 2027</span>
+        <span class="bn-only font-bn-serif">শুভ বিবাহ: রবিবার, ১৪ মার্চ ২০২৭</span>
+      </div>
+
+      <!-- Live Countdown Timer to 14 March 2027 -->
+      <div class="countdown-wrap">
+        <div class="countdown-title">
+          <span class="en-only">Counting down to our wedding day</span>
+          <span class="bi-sep"> &bull; </span>
+          <span class="bn-only font-bn">শুভ দিনের অপেক্ষায়</span>
+        </div>
+        <div class="countdown-grid">
+          <div class="cd-card">
+            <span class="cd-num" id="cdDays">00</span>
+            <span class="cd-lbl"><span class="en-only">Days</span><span class="bi-sep"> / </span><span class="bn-only font-bn">দিন</span></span>
+          </div>
+          <div class="cd-card">
+            <span class="cd-num" id="cdHours">00</span>
+            <span class="cd-lbl"><span class="en-only">Hours</span><span class="bi-sep"> / </span><span class="bn-only font-bn">ঘণ্টা</span></span>
+          </div>
+          <div class="cd-card">
+            <span class="cd-num" id="cdMins">00</span>
+            <span class="cd-lbl"><span class="en-only">Mins</span><span class="bi-sep"> / </span><span class="bn-only font-bn">মিনিট</span></span>
+          </div>
+          <div class="cd-card">
+            <span class="cd-num" id="cdSecs">00</span>
+            <span class="cd-lbl"><span class="en-only">Secs</span><span class="bi-sep"> / </span><span class="bn-only font-bn">সেকেন্ড</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#events" class="btn-rose">
+          <span class="en-only">View Events</span>
+          <span class="bi-sep"> / </span>
+          <span class="bn-only font-bn">অনুষ্ঠানসূচি</span>
+        </a>
+        <a href="#contact" class="btn-champagne">
+          <span class="en-only">Contact Us</span>
+          <span class="bi-sep"> / </span>
+          <span class="bn-only font-bn">যোগাযোগ</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       4. FAMILY BLESSINGS SECTION
+       ===================================================================== -->
+  <section class="section section-alabaster" id="blessings">
+    <div class="container">
+      <h2 class="section-heading-en en-only">With Love &amp; Blessings</h2>
+      <div class="section-heading-bn bn-only">সাদর আমন্ত্রণ ও আশীর্বাদ</div>
+      <div class="lotus-divider">
+        <svg width="24" height="18" viewBox="0 0 26 20" fill="currentColor"><path d="M13 1C15.5 6 19 8.5 25 10C19 11.5 15.5 14 13 19C10.5 14 7 11.5 1 10C7 8.5 10.5 6 13 1Z"/></svg>
+      </div>
+
+      <div class="note-frame">
+        <p class="note-en en-only">
+          With the blessings of our elders and the warmth of our families, we warmly invite you
+          to grace the auspicious wedding ceremony of Sourav Das &amp; Sumpa Chakraborty.
+        </p>
+        <p class="note-bn bn-only">
+          পরম করুণাময়ের আশীর্বাদে এবং গুরুজনদের শুভেচ্ছায় সৌরভ দাস ও সুম্পা চক্রবর্তীর শুভ বিবাহ
+          অনুষ্ঠানে আপনাদের সপরিবারে উপস্থিতি ও আশীর্বাদ একান্তভাবে কামনা করি।
+        </p>
+      </div>
+
+      <div class="family-grid">
+        <!-- Groom's Family -->
+        <div class="family-card">
+          <span class="family-badge badge-rose">
+            <span class="en-only">Groom's Family</span><span class="bi-sep"> / </span><span class="bn-only font-bn">বরপক্ষ</span>
+          </span>
+          <div class="family-person-en en-only">Sourav Das</div>
+          <div class="family-person-bn bn-only">সৌরভ দাস</div>
+          <p class="family-members">
+            <span class="en-only">
+              Son of: <strong>Sanjay Das</strong> &amp; <strong>Rita Das</strong><br/>
+              Brother: <strong>Souvik Das</strong>
+            </span>
+            <span class="bn-only bn-block font-bn" style="margin-top:0.35rem;">
+              পিতা: <strong>সঞ্জয় দাস</strong>, মাতা: <strong>রীতা দাস</strong><br/>
+              ভাই: <strong>সৌভিক দাস</strong>
+            </span>
+          </p>
+        </div>
+
+        <!-- Bride's Family -->
+        <div class="family-card">
+          <span class="family-badge badge-sage">
+            <span class="en-only">Bride's Family</span><span class="bi-sep"> / </span><span class="bn-only font-bn">কনেপক্ষ</span>
+          </span>
+          <div class="family-person-en en-only">Sumpa Chakraborty</div>
+          <div class="family-person-bn bn-only">সুম্পা চক্রবর্তী</div>
+          <p class="family-members">
+            <span class="en-only">
+              Daughter of: <strong>Susanta Chakraborty</strong> &amp; <strong>Tumpa Chakraborty</strong><br/>
+              Sister: <strong>Sudipa Chakraborty</strong>
+            </span>
+            <span class="bn-only bn-block font-bn" style="margin-top:0.35rem;">
+              পিতা: <strong>সুশান্ত চক্রবর্তী</strong>, মাতা: <strong>টুম্পা চক্রবর্তী</strong><br/>
+              বোন: <strong>সুদীপা চক্রবর্তী</strong>
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. EVENTS SECTION (WEDDING & RECEPTION)
+       ===================================================================== -->
+  <section class="section section-blush" id="events">
+    <div class="container">
+      <h2 class="section-heading-en en-only">Wedding Celebrations</h2>
+      <div class="section-heading-bn bn-only">শুভ অনুষ্ঠানসূচি</div>
+      <div class="lotus-divider">
+        <svg width="24" height="18" viewBox="0 0 26 20" fill="currentColor"><path d="M13 1C15.5 6 19 8.5 25 10C19 11.5 15.5 14 13 19C10.5 14 7 11.5 1 10C7 8.5 10.5 6 13 1Z"/></svg>
+      </div>
+
+      <div class="events-grid" style="max-width: 520px; grid-template-columns: 1fr;">
+        <!-- Wedding Ceremony Card -->
+        <div class="event-card">
+          <div>
+            <span class="family-badge badge-rose">
+              <span class="en-only">Wedding Ceremony</span><span class="bi-sep"> / </span><span class="bn-only font-bn">মাঙ্গলিক অনুষ্ঠান</span>
+            </span>
+            <h3 class="event-title-en en-only">Wedding</h3>
+            <div class="event-title-bn bn-only">শুভ বিবাহ</div>
+
+            <p class="event-detail">
+              <strong class="en-only">Date:</strong><span class="en-only"> Sunday, 14 March 2027</span>
+              <span class="bn-only bn-block font-bn"><strong>তারিখ:</strong> রবিবার, ১৪ মার্চ ২০২৭</span>
+            </p>
+            <p class="event-detail">
+              <strong class="en-only">Time:</strong><span class="en-only"> 6:00 PM onwards</span>
+              <span class="bn-only bn-block font-bn"><strong>সময়:</strong> সন্ধ্যা ৬:০০ টা থেকে</span>
+            </p>
+            <p class="event-detail">
+              <strong class="en-only">Venue:</strong><span class="en-only"> 150/2, Beleghata Main Rd, Kulia, Beleghata, Kolkata - 700010</span>
+              <span class="bn-only bn-block font-bn"><strong>স্থান:</strong> ১৫০/২, বেলেঘাটা মেইন রোড, কুলিয়া, বেলেঘাটা, কলকাতা - ৭০০০১০</span>
+            </p>
+            <div class="landmark-pill">
+              <span class="en-only"><strong>Landmark:</strong> Near Gandhi Bhawan</span>
+              <span class="bn-only bn-block font-bn"><strong>ল্যান্ডমার্ক:</strong> গান্ধী ভবনের কাছে</span>
+            </div>
+          </div>
+
+          <div class="event-buttons">
+            <a id="weddingMapLink" href="#" target="_blank" rel="noopener" class="btn-pill-sm btn-pill-rose">
+              <span class="en-only">Open in Google Maps</span><span class="bn-only font-bn">গুগল ম্যাপে দেখুন</span>
+            </a>
+            <button type="button" class="btn-pill-sm btn-pill-gold" onclick="downloadICS('wedding')">
+              <span class="en-only">Download Calendar (.ics)</span><span class="bn-only font-bn">ক্যালেন্ডার (.ics)</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. 9-PHOTO POLAROID GALLERY
+       ===================================================================== -->
+  <section class="section section-pearl" id="gallery">
+    <div class="container">
+      <h2 class="section-heading-en en-only">Photo Gallery</h2>
+      <div class="section-heading-bn bn-only">স্মৃতির অ্যালবাম</div>
+      <div class="lotus-divider">
+        <svg width="24" height="18" viewBox="0 0 26 20" fill="currentColor"><path d="M13 1C15.5 6 19 8.5 25 10C19 11.5 15.5 14 13 19C10.5 14 7 11.5 1 10C7 8.5 10.5 6 13 1Z"/></svg>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. CONTACT US SECTION (Direct Call & WhatsApp — No RSVP Form)
+       ===================================================================== -->
+  <section class="section section-blush" id="contact">
+    <div class="container">
+      <h2 class="section-heading-en en-only">Contact Us</h2>
+      <div class="section-heading-bn bn-only">যোগাযোগ</div>
+      <div class="lotus-divider">
+        <svg width="24" height="18" viewBox="0 0 26 20" fill="currentColor"><path d="M13 1C15.5 6 19 8.5 25 10C19 11.5 15.5 14 13 19C10.5 14 7 11.5 1 10C7 8.5 10.5 6 13 1Z"/></svg>
+      </div>
+
+      <div class="rsvp-card" style="text-align: center;">
+        <p class="event-detail" style="margin-bottom: 1.5rem;">
+          <span class="en-only">For any queries, directions, or assistance, please feel free to reach out to us directly.</span>
+          <span class="bn-only bn-block font-bn" style="margin-top: 0.35rem;">যেকোনো তথ্য বা দিকনির্দেশনার জন্য অনুগ্রহ করে আমাদের সাথে সরাসরি যোগাযোগ করুন।</span>
+        </p>
+
+        <div class="direct-call-box" style="margin-top: 0; padding-top: 0; border-top: none;">
+          <div class="direct-call-title">
+            <span class="en-only">Call Directly</span><span class="bi-sep"> / </span><span class="bn-only font-bn">সরাসরি ফোন করুন</span>
+          </div>
+          <div class="call-buttons-row" style="margin-bottom: 1.4rem;">
+            <a href="tel:+918697940387" class="btn-pill-sm btn-pill-gold">
+              &#9742; +91 86979 40387
+            </a>
+            <a href="tel:+916291397046" class="btn-pill-sm btn-pill-gold">
+              &#9742; +91 62913 97046
+            </a>
+          </div>
+
+          <div class="direct-call-title">
+            <span class="en-only">WhatsApp</span><span class="bi-sep"> / </span><span class="bn-only font-bn">হোয়াটসঅ্যাপ</span>
+          </div>
+          <div class="call-buttons-row">
+            <a href="https://wa.me/918697940387" target="_blank" rel="noopener" class="btn-pill-sm btn-pill-rose">
+              WhatsApp: +91 86979 40387
+            </a>
+            <a href="https://wa.me/916291397046" target="_blank" rel="noopener" class="btn-pill-sm btn-pill-rose">
+              WhatsApp: +91 62913 97046
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Light Frosted Lightbox Modal -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">&#8249;</button>
+    <div class="lb-inner">
+      <div class="lb-frame" id="lbFrame"></div>
+      <div class="lb-caption" id="lbCaption"></div>
+      <div class="lb-counter" id="lbCounter"></div>
+    </div>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">&#8250;</button>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- =====================================================================
+       8. FOOTER
+       ===================================================================== -->
+  <footer>
+    <div class="lotus-divider" style="margin-top:0;margin-bottom:1.15rem;">
+      <svg width="24" height="18" viewBox="0 0 26 20" fill="currentColor"><path d="M13 1C15.5 6 19 8.5 25 10C19 11.5 15.5 14 13 19C10.5 14 7 11.5 1 10C7 8.5 10.5 6 13 1Z"/></svg>
+    </div>
+    <div class="footer-names-en">Sourav Das &amp; Sumpa Chakraborty</div>
+    <div class="footer-names-bn">সৌরভ দাস ও সুম্পা চক্রবর্তী</div>
+    <p>14 March 2027</p>
+    <p class="font-bn" style="margin-top:0.35rem;">আপনার সাদর উপস্থিতি ও আশীর্বাদ একান্ত কাম্য</p>
+  </footer>
+
+  <script>
+    /* =====================================================================
+       CONFIGURATION & REAL DETAILS (Hosting-Ready, Preview Tools Disabled)
+       ===================================================================== */
+    const WEDDING_DATE_ISO = "2027-03-14T18:00:00+05:30";
+    const WEDDING_QUERY = "150/2 Beleghata Main Rd Kulia Beleghata Kolkata 700010 near Gandhi Bhawan";
+
+    // Build Google Maps search URLs dynamically
+    document.getElementById("weddingMapLink").href =
+      `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(WEDDING_QUERY)}`;
+
+    const GALLERY_ITEMS = [
+      { src: "photo1.jpg", en: "Together Forever", bn: "চিরদিনের পথচলা" },
+      { src: "photo2.jpg", en: "Quiet Moments", bn: "মধুর মুহূর্ত" },
+      { src: "photo3.jpg", en: "Golden Hour", bn: "সোনালী বিকেল" },
+      { src: "photo4.jpg", en: "Laughter & Love", bn: "হাসি ও ভালোবাসা" },
+      { src: "photo5.jpg", en: "Pure Joy", bn: "আনন্দের ছোঁয়া" },
+      { src: "photo6.jpg", en: "Hand in Hand", bn: "হাতে হাত রেখে" },
+      { src: "photo7.jpg", en: "Timeless Kolkata", bn: "কলকাতার মায়ায়" },
+      { src: "photo8.jpg", en: "Endless Smiles", bn: "মিষ্টি হাসি" },
+      { src: "photo9.jpg", en: "By the Ganges", bn: "গঙ্গার তীরে" }
+    ];
+
+    /* Graceful pastel SVG fallback if photos/photoN.jpg is missing */
+    function makePastelSvgDataUri(index) {
+      const n = index + 1;
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+          <defs>
+            <linearGradient id="g${n}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFDF9"/>
+              <stop offset="55%" stop-color="#FBF2EB"/>
+              <stop offset="100%" stop-color="#F6E5E1"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#g${n})"/>
+          <rect x="20" y="20" width="360" height="460" rx="18" fill="none" stroke="#D8BA85" stroke-width="1.5" stroke-dasharray="6 5"/>
+          <g transform="translate(200,210)" fill="none" stroke="#C08278" stroke-width="1.6" opacity="0.65">
+            <ellipse rx="22" ry="52"/>
+            <ellipse rx="22" ry="52" transform="rotate(45)"/>
+            <ellipse rx="22" ry="52" transform="rotate(90)"/>
+            <ellipse rx="22" ry="52" transform="rotate(135)"/>
+            <circle r="12" fill="#E2C799" stroke="none"/>
+          </g>
+          <text x="200" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4A3A35">Photo ${n}</text>
+          <text x="200" y="362" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8F7B73">photos/photo${n}.jpg</text>
+        </svg>`;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.trim());
+    }
+
+    function handleImgFallback(img, idx) {
+      img.onerror = null;
+      img.src = makePastelSvgDataUri(idx);
+    }
+
+    /* Toast Helper */
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 3800);
+    }
+
+    /* Bengali Digits Helper */
+    const bnDigits = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+    const toBnDigits = (s) => String(s).replace(/\d/g, (d) => bnDigits[Number(d)]);
+
+    /* Language Switcher */
+    let currentLang = "both";
+    document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentLang = btn.getAttribute("data-set-lang");
+        document.body.setAttribute("data-lang", currentLang);
+        document.querySelectorAll("[data-set-lang]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        updateCountdown();
+      });
+    });
+
+    /* Web Audio API Soft Ambient Chime Fallback */
+    let audioCtx = null;
+    let ambientTimer = null;
+    let usingAmbient = false;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playChimeNote(freq, dur = 2.4, vol = 0.05) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.06);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.05);
+    }
+
+    function playOpeningChime() {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+        setTimeout(() => playChimeNote(f, 2.2, 0.045), i * 160);
+      });
+    }
+
+    function startAmbientChimes() {
+      if (ambientTimer) return;
+      usingAmbient = true;
+      const notes = [261.63, 329.63, 392.00, 440.00, 523.25, 587.33];
+      let step = 0;
+      playChimeNote(notes[0], 3.0, 0.032);
+      ambientTimer = setInterval(() => {
+        step = (step + 1) % notes.length;
+        playChimeNote(notes[step], 3.0, 0.028);
+      }, 2400);
+    }
+
+    function stopAmbientChimes() {
+      usingAmbient = false;
+      if (ambientTimer) {
+        clearInterval(ambientTimer);
+        ambientTimer = null;
+      }
+    }
+
+    /* Music Controller */
+    const welcomeOverlay = document.getElementById("welcomeOverlay");
+    const bgMusic = document.getElementById("bgMusic");
+    const musicBtn = document.getElementById("musicBtn");
+    const musicBtnLabel = document.getElementById("musicBtnLabel");
+    let isMusicPlaying = false;
+
+    function playAudio() {
+      bgMusic.play().then(() => {
+        stopAmbientChimes();
+        isMusicPlaying = true;
+        musicBtn.classList.add("playing");
+        musicBtnLabel.textContent = "Playing";
+      }).catch(() => {
+        startAmbientChimes();
+        isMusicPlaying = true;
+        musicBtn.classList.add("playing");
+        musicBtnLabel.textContent = "Chimes";
+      });
+    }
+
+    function pauseAudio() {
+      bgMusic.pause();
+      stopAmbientChimes();
+      isMusicPlaying = false;
+      musicBtn.classList.remove("playing");
+      musicBtnLabel.textContent = "Paused";
+    }
+
+    function openEnvelope(startMusic) {
+      welcomeOverlay.classList.add("opened");
+      document.body.classList.remove("no-scroll");
+      if (startMusic) {
+        playOpeningChime();
+        playAudio();
+      }
+    }
+
+    document.getElementById("openWithMusicBtn").addEventListener("click", () => openEnvelope(true));
+    document.getElementById("openSilentBtn").addEventListener("click", () => openEnvelope(false));
+    musicBtn.addEventListener("click", () => isMusicPlaying ? pauseAudio() : playAudio());
+
+    /* Live Countdown Timer to 14 March 2027 */
+    const weddingTargetMs = new Date(WEDDING_DATE_ISO).getTime();
+    function formatNum(n) {
+      const s = String(Math.max(0, n)).padStart(2, "0");
+      return currentLang === "bn" ? toBnDigits(s) : s;
+    }
+
+    function updateCountdown() {
+      const diff = weddingTargetMs - Date.now();
+      const d = diff > 0 ? Math.floor(diff / 86400000) : 0;
+      const h = diff > 0 ? Math.floor((diff / 3600000) % 24) : 0;
+      const m = diff > 0 ? Math.floor((diff / 60000) % 60) : 0;
+      const s = diff > 0 ? Math.floor((diff / 1000) % 60) : 0;
+
+      document.getElementById("cdDays").textContent = formatNum(d);
+      document.getElementById("cdHours").textContent = formatNum(h);
+      document.getElementById("cdMins").textContent = formatNum(m);
+      document.getElementById("cdSecs").textContent = formatNum(s);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /* 9-Photo Polaroid Gallery & Lightbox */
+    const galleryGrid = document.getElementById("galleryGrid");
+    const lightbox = document.getElementById("lightbox");
+    const lbFrame = document.getElementById("lbFrame");
+    const lbCaption = document.getElementById("lbCaption");
+    const lbCounter = document.getElementById("lbCounter");
+    let lbIndex = 0;
+
+    function renderGallery() {
+      galleryGrid.innerHTML = "";
+      GALLERY_ITEMS.forEach((item, idx) => {
+        const card = document.createElement("div");
+        card.className = "polaroid-card";
+        card.innerHTML = `
+          <div class="polaroid-img-wrap">
+            <img src="${item.src}" alt="${item.en}" onerror="handleImgFallback(this, ${idx})" />
+          </div>
+          <div class="polaroid-caption">
+            <span class="en-only">${item.en}</span>
+            <span class="cap-bn bn-only">${item.bn}</span>
+          </div>
+        `;
+        card.addEventListener("click", () => openLightbox(idx));
+        galleryGrid.appendChild(card);
+      });
+    }
+
+    function updateLightbox() {
+      const item = GALLERY_ITEMS[lbIndex];
+      lbFrame.innerHTML = `<img src="${item.src}" alt="${item.en}" onerror="handleImgFallback(this, ${lbIndex})" />`;
+      lbCaption.textContent = currentLang === "bn" ? item.bn : currentLang === "en" ? item.en : `${item.en} • ${item.bn}`;
+      lbCounter.textContent = `${lbIndex + 1} / ${GALLERY_ITEMS.length}`;
+    }
+
+    function openLightbox(idx) {
+      lbIndex = idx;
+      updateLightbox();
+      lightbox.classList.add("open");
+    }
+
+    function closeLightbox() { lightbox.classList.remove("open"); }
+    function stepLightbox(dir) {
+      lbIndex = (lbIndex + dir + GALLERY_ITEMS.length) % GALLERY_ITEMS.length;
+      updateLightbox();
+    }
+
+    document.getElementById("lbClose").addEventListener("click", closeLightbox);
+    document.getElementById("lbPrev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lbNext").addEventListener("click", () => stepLightbox(1));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    /* Add to Calendar (.ics) Download */
+    function downloadICS(type) {
+      const isWedding = type === "wedding";
+      const summary = isWedding
+        ? "Sourav Das & Sumpa Chakraborty Wedding (শুভ বিবাহ)"
+        : "Sourav Das & Sumpa Chakraborty Reception (প্রীতিভোজ)";
+      const dtStart = isWedding ? "20270314T123000Z" : "20270316T123000Z";
+      const dtEnd = isWedding ? "20270314T173000Z" : "20270316T173000Z";
+      const loc = isWedding
+        ? "150/2, Beleghata Main Rd, Kulia, Beleghata, Kolkata - 700010 (Near Gandhi Bhawan)"
+        : "Gyan Manch, 89 Purbanchal, GA Block, Sector 3, Kolkata 700097 (Beside St. Francis Xavier School, Opp. Hyatt Regency)";
+
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Sourav Das and Sumpa Chakraborty Wedding//EN",
+        "BEGIN:VEVENT",
+        `DTSTART:${dtStart}`,
+        `DTEND:${dtEnd}`,
+        `SUMMARY:${summary}`,
+        `LOCATION:${loc}`,
+        `DESCRIPTION:${summary}`,
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = isWedding ? "sourav-sumpa-wedding.ics" : "sourav-sumpa-reception.ics";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Calendar invite (.ics) downloaded!");
+    }
+
+    /* Subtle Falling Blush Rose-Petals & Gold Sparkles */
+    const canvas = document.getElementById("petalsCanvas");
+    const ctx = canvas.getContext("2d");
+    const colors = [
+      "rgba(235, 200, 194, 0.55)",
+      "rgba(226, 199, 153, 0.45)",
+      "rgba(246, 229, 225, 0.65)"
+    ];
+    let petals = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function initPetals() {
+      resizeCanvas();
+      petals = Array.from({ length: 20 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: 3.5 + Math.random() * 4.5,
+        vy: 0.4 + Math.random() * 0.65,
+        sway: Math.random() * Math.PI * 2,
+        rot: Math.random() * Math.PI * 2,
+        c: colors[Math.floor(Math.random() * colors.length)]
+      }));
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      petals.forEach((p) => {
+        p.y += p.vy;
+        p.sway += 0.012;
+        p.x += Math.sin(p.sway) * 0.45;
+        p.rot += 0.008;
+        if (p.y > canvas.height + 10) {
+          p.y = -10;
+          p.x = Math.random() * canvas.width;
+        }
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.c;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    renderGallery();
+    initPetals();
+    animate();
+  </script>
+</body>
+</html>
