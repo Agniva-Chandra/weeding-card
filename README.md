@@ -1,2 +1,2 @@
-# weeding-card
-weeding card
+# wedding-card
+wedding card
